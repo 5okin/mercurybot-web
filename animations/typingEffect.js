@@ -13,6 +13,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const botTypes = [
         { name: "Discord", color: "#5865F2", intro: defaultIntroTxt, pauseTime: 1000 },
         { name: "Bluesky", color: "#0095FF", intro: defaultIntroTxt, pauseTime: 1000 },
+        { name: "Telegram", color: "#0088CC", intro: defaultIntroTxt, pauseTime: 1000 },
         { name: "Twitte", color: "#1DA1F2", intro: defaultIntroTxt, pauseTime: 100 },
         { name: "𝕏", color: "#1DA1F2", intro: "I was an ", pauseTime: 1000 }
     ];
