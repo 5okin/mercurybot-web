@@ -192,3 +192,17 @@ p {
 .icon {
   filter: invert(1) brightness(2) saturate(0);
 }
+
+@media (max-width: 767px) {
+  #about {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  [data-animate] {
+    opacity: 1;
+    transform: none;
+    animation: none;
+  }
+}
